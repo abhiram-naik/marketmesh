@@ -7,6 +7,8 @@ withdrawals and transfers with **idempotency keys**, and **row-level locking**
 (`SELECT ... FOR UPDATE`) so money can't be double-spent, even when many requests
 hit the same account at the same moment.
 
+**Live demo:** https://marketmesh-e9cf.onrender.com (interactive API docs with demo accounts; free tier, so the first load after idle can take ~50 s)
+
 Backend only. Explore it through the interactive Swagger UI at `/docs`.
 
 **Stack:** Python 3.12 · FastAPI · SQLAlchemy 2 · PostgreSQL 16 · Alembic · pytest · Docker · GitHub Actions
